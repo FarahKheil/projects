@@ -1,0 +1,102 @@
+
+body{
+    background-color: aliceblue;
+    font-family: cursive;
+}
+
+h1{
+    color: rgb(199, 138, 69);
+    font-family:cursive;
+    text-align: center;
+}
+.image-container{
+    display: flex;
+    flex-direction:row;
+    align-items: flex-start;
+    gap: 10px;
+}
+p{
+    color: rgb(161, 87, 2);
+    font-size: 20px;
+    border: 2px solid brown;
+    padding: 5px;
+    width: fit-content;
+    position: relative;
+    top: -20px;
+}
+img {
+  width: 20%; 
+  border: 2px solid brown;
+  border-radius: 10px;
+}
+
+h2{ 
+    color: rgb(161, 87, 2);
+}
+
+.box-container{
+    display: flex;
+    flex-direction:column;
+    align-items: flex-start;
+    gap:10px;
+}
+.hobby-box {
+    color: rgb(161, 87, 2);
+    font-size: 20px;
+    border: 2px solid brown;
+    padding: 0;
+    width: fit-content;
+}
+
+.hobby-box h2, .hobby-boxul, .hobby-boxli {
+    padding:5px;
+}
+
+.goal-box {
+    color: rgb(161, 87, 2);
+    font-size: 20px;
+    border: 2px solid brown;
+    padding: 0;
+    width: fit-content;
+}
+.goal-boxh2, .goal-boxol, .goal-boxli {
+    padding: 5px;
+}
+button {
+    width: 70px;
+    height: 32px;
+    font-size: 15px;
+    background-color: rgb(139, 79, 9);
+    color: rgb(224, 174, 7);
+    padding: 10 px 20 px;
+    border: rgb(247, 153, 76);
+}
+button:hover {
+    background-color: rgb(22, 20, 20);
+    color: rgb(223, 167, 85)
+}
+#greeting {
+    font-size: 30px;
+    color: rgb(66, 38, 5);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+input {
+    width: 100px;
+    height: 40px;
+    color: brown;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    font-size: 15px;
+}
+footer {
+    font-size: 8px;
+    background-color:rgb(241, 187, 115) ;
+    color :rgb(160, 109, 50);
+    padding:10px;
+    text-align: center;
+    margin-top: 40px;
+}
+footer p {
+    border: none;
+    margin: 0;
+}
